@@ -1,0 +1,69 @@
+﻿e3a4a32 | 2026-03-30 00:21:06 +0200 | wiemassadi | Fix title formatting in ReportsPage component
+38f9778 | 2026-03-30 00:09:23 +0200 | wiemassadi | Merge pull request #14 from 2ING-PROJECT/partage-wiem
+a1b24f9 | 2026-03-30 00:05:06 +0200 | wiemassadi | Merge branch 'main' into partage-wiem
+5860bb1 | 2026-03-29 22:27:50 +0100 | adem chaabani | fix: change to the correct method for fetching refs
+8aa7c66 | 2026-03-29 22:27:50 +0100 | adem chaabani | fix: change to the correct method for fetching refs
+8168034 | 2026-03-29 22:08:44 +0100 | adem chaabani | format the codebase
+4f5626b | 2026-03-29 21:10:33 +0100 | khalil ben abada | Merge pull request #16 from 2ING-PROJECT/generation_rapport_html
+308d835 | 2026-03-29 21:02:39 +0100 | khalilabada | modifications finale
+650ddea | 2026-03-29 18:43:20 +0100 | Montaha Sakly | Merge pull request #15 from 2ING-PROJECT/userStoryBranch
+7ed8c54 | 2026-03-29 18:41:24 +0100 | Montaha Sakly | user story updates
+b1e3c44 | 2026-03-28 02:10:14 +0100 | Wiem Assadi |  delete report
+d0f77ae | 2026-03-28 01:40:55 +0100 | wiemassadi | Merge pull request #13 from 2ING-PROJECT/partage-wiem
+1f02855 | 2026-03-28 01:39:35 +0100 | Wiem Assadi | update  report page
+c877ba3 | 2026-03-28 01:30:15 +0100 | Wiem Assadi | update  report page
+3db8c45 | 2026-03-28 00:27:16 +0100 | adem chaabani | Merge pull request #12 from 2ING-PROJECT/partage-wiem
+9a4b155 | 2026-03-28 00:26:55 +0100 | adem chaabani | Merge branch 'main' into partage-wiem
+9e27e38 | 2026-03-28 00:15:02 +0100 | wiemassadi | Merge pull request #11 from 2ING-PROJECT/DashboardBranch
+b46c04b | 2026-03-27 23:57:40 +0100 | Wiem Assadi | interface report
+0087b9c | 2026-03-27 02:21:36 +0100 | Ikram fessi | fixing dashboardPage
+f4207c4 | 2026-03-27 02:19:50 +0100 | Ikram fessi | adding appLayout to all the pages
+932d605 | 2026-03-27 00:50:56 +0100 | Ikram fessi | Adding DashboardPage + Applayout
+1e0ac1c | 2026-03-26 21:27:33 +0100 | IkramKf | Merge pull request #9 from 2ING-PROJECT/projectsBranch
+118fca7 | 2026-03-26 16:20:33 +0100 | Montaha Sakly | crud report versions
+bd6859a | 2026-03-26 02:52:15 +0100 | khalil ben abada | Merge pull request #10 from 2ING-PROJECT/generation_rapport_html
+62dd05f | 2026-03-26 02:49:32 +0100 | khalilabada | Mise ├á jour des rapports HTML et sprints
+45463cc | 2026-03-26 00:23:12 +0100 | Wiem Assadi | Mon travail local
+bdc3e14 | 2026-03-25 19:55:50 +0100 | Kachroudi Maali | feat: restrict sprint creation to students only (UI + button disabled)
+66f9158 | 2026-03-23 04:19:31 +0100 | adem chaabani | Merge pull request #8 from 2ING-PROJECT/feature/project-validation
+803043d | 2026-03-23 04:19:24 +0100 | adem chaabani | Merge branch 'main' into feature/project-validation
+7d14ea9 | 2026-03-23 04:15:47 +0100 | adem chaabani | Merge pull request #7 from 2ING-PROJECT/feat/meeting
+0cca735 | 2026-03-23 03:34:22 +0100 | ismail | Add task validation flow and format project
+b12df03 | 2026-03-22 20:25:14 +0100 | adem chaabani | feat: add meeting interfaces
+0c71a3f | 2026-03-21 05:49:17 +0100 | khalilabada | Merge: Int├®gration des rapports HTML et am├®lioration des composants sprint
+f5805fe | 2026-03-21 05:41:02 +0100 | khalilabada | derniers modifs
+a897575 | 2026-03-21 05:37:37 +0100 | Azza-Jaziri | Merge pull request #6 from 2ING-PROJECT/WorkFBranch
+a440513 | 2026-03-21 05:19:32 +0100 | Azza-Jaziri | workflow done
+6fb730e | 2026-03-21 04:45:53 +0100 | khalilabada | Mise ├á jour des composants et pages
+414c008 | 2026-03-21 04:03:55 +0100 | Azza-Jaziri | workflow worked
+bbeab9e | 2026-03-21 03:08:19 +0100 | Azza-Jaziri | create workflow service
+4b37fc4 | 2026-03-21 02:54:30 +0100 | khalilabada | Merge: Int├®gration des rapports HTML
+dcd20c7 | 2026-03-21 02:16:02 +0100 | Azza-Jaziri | logic create task fixed
+7305efe | 2026-03-20 22:45:29 +0100 | Azza-Jaziri | Merge pull request #5 from 2ING-PROJECT/TaskBranch
+dc68699 | 2026-03-20 21:40:16 +0100 | Azza-Jaziri | filtred list task
+0a50187 | 2026-03-20 21:14:05 +0100 | Azza-Jaziri | create statistique
+0a8872a | 2026-03-20 20:11:07 +0100 | Azza-Jaziri | last update
+f2bcae5 | 2026-03-20 19:52:12 +0100 | Azza-Jaziri | update task worked
+e97970e | 2026-03-20 18:23:12 +0100 | Azza-Jaziri | create Task worked
+24a631b | 2026-03-20 16:51:27 +0100 | Azza-Jaziri | create viewTasks + updateTaskStatut
+f4b4c91 | 2026-03-19 23:46:54 +0100 | wiemassadi | Merge pull request #4 from 2ING-PROJECT/userStoryBranch
+dcb9c92 | 2026-03-18 21:48:03 +0100 | Montaha Sakly | Remove old file userStory-header.tsx after rename
+6465695 | 2026-03-18 21:34:11 +0100 | Montaha Sakly | Rename userStory-header.tsx to sprint-header.tsx to match component name
+9a79a59 | 2026-03-18 21:11:29 +0100 | Montaha Sakly | implement user stories page and CRUD functionality
+7556f00 | 2026-03-16 20:04:13 +0100 | adem chaabani | Merge pull request #3 from 2ING-PROJECT/sprintsBranch
+e753740 | 2026-03-16 04:39:44 +0100 | Ikram fessi | Fixing sprint's logic
+a30b3a7 | 2026-03-16 03:46:56 +0100 | Ikram fessi | Fixing projet components
+9178c60 | 2026-03-16 03:29:45 +0100 | Ikram fessi | Fixing projet logic - deleting pages
+3c0b07d | 2026-03-16 02:10:36 +0100 | Ikram fessi | Fixing create button ability in ProjectPage
+6c94dda | 2026-03-16 01:59:08 +0100 | Ikram fessi | Fixing sprint logic
+40a7b01 | 2026-03-16 00:47:28 +0100 | Ikram fessi | Merge remote-tracking branch 'origin/main' into sprintsBranch
+353d772 | 2026-03-16 00:38:02 +0100 | IkramKf | Merge pull request #2 from 2ING-PROJECT/projectsBranch
+0f049c2 | 2026-03-15 21:38:00 +0100 | Kachroudi Maali | feat: use email to find supervisor, update projects UI to english
+c3fb4fb | 2026-03-15 17:52:31 +0100 | Ikram fessi | Updating sprint page + routes
+77cf581 | 2026-03-15 17:30:30 +0100 | Ikram fessi | Merge main into sprint + r├®solution conflits
+3509c52 | 2026-03-15 17:14:04 +0100 | IkramKf | Merge pull request #1 from 2ING-PROJECT/projectsBranch
+3d7883b | 2026-03-15 16:01:45 +0100 | Kachroudi Maali | feat: projects pages  - equipe A
+c64a403 | 2026-03-15 01:34:30 +0100 | Ikram fessi | adding sprints page + components
+c1a739e | 2026-02-28 23:15:50 +0100 | adem chaabani | add CONTRIBUTING.md
+4a36abb | 2026-02-28 23:09:22 +0100 | adem chaabani | copy the schemas of the backend
+2a4ea28 | 2026-02-28 22:54:46 +0100 | adem chaabani | batman
