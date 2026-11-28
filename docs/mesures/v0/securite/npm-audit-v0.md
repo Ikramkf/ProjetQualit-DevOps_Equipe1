@@ -3,7 +3,7 @@
 > Fichier généré automatiquement par `scripts/audit-report.js`. Ne pas modifier à la main : relancer le script.
 
 - Date de génération : 28/11/2026
-- Source : `docs/mesures/v0/securite/npm-audit-v0.json`
+- Source : `docs/mesures/v0/securite/npm-audit-v0.json` (produit par `npm audit --json`)
 - Rapport complet : `npm-audit-v0.json`
 - Dépendances analysées : 221 (production : 156, développement : 64)
 

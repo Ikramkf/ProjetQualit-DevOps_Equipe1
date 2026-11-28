@@ -1,37 +1,36 @@
 #!/usr/bin/env node
 /**
- * Génère un rapport Markdown à partir de `npm audit`.
+ * Génère un rapport Markdown à partir d'un rapport JSON de `npm audit`.
+ *
+ * Le script ne lance aucune commande (pas de child_process) : il lit seulement
+ * un fichier JSON produit au préalable par `npm audit --json`.
  *
  * Utilisation :
- *   node scripts/audit-report.js <dossier-de-sortie> [étiquette]
- *       → lance `npm audit --json` sur le dossier courant, puis écrit
- *         <dossier>/npm-audit-<étiquette>.json et <dossier>/npm-audit-<étiquette>.md
- *
- *   node scripts/audit-report.js <dossier-de-sortie> [étiquette] --from <rapport.json>
- *       → n'exécute pas npm audit : relit un rapport JSON déjà enregistré
- *         (utile pour la v0, mesurée sur le tag v0-baseline)
+ *   node scripts/audit-report.js <dossier-de-sortie> <étiquette> --from <rapport.json>
+ *       → écrit <dossier>/npm-audit-<étiquette>.md
+ *         (et une copie propre du JSON en <dossier>/npm-audit-<étiquette>.json si la source est ailleurs)
  *
  * Exemples :
- *   node scripts/audit-report.js docs/mesures/v0/securite v0 --from docs/mesures/v0/securite/npm-audit-v0.json
- *   node scripts/audit-report.js docs/mesures/v1/securite v1
+ *   npm audit --json | Out-File -Encoding utf8 npm-audit-v1.json      (PowerShell)
+ *   npm audit --json > npm-audit-v1.json || true                       (Linux / CI)
+ *   node scripts/audit-report.js docs/mesures/v1/securite v1 --from npm-audit-v1.json
  *
- * Aucune dépendance : seulement Node.js (fs, path, child_process).
+ * Aucune dépendance : seulement Node.js (fs, path).
  */
 const fs = require("fs")
 const path = require("path")
-const { execSync } = require("child_process")
 
 const args = process.argv.slice(2)
-if (args.length === 0 || args.includes("--help")) {
-  console.log("Usage : node scripts/audit-report.js <dossier-de-sortie> [étiquette] [--from rapport.json]")
-  process.exit(args.length === 0 ? 1 : 0)
-}
-
 const fromIndex = args.indexOf("--from")
 const fromFile = fromIndex >= 0 ? args[fromIndex + 1] : null
 const positional = args.filter((a, i) => !(fromIndex >= 0 && (i === fromIndex || i === fromIndex + 1)))
 const outDir = positional[0]
 const label = positional[1] || "rapport"
+
+if (!outDir || !fromFile || args.includes("--help")) {
+  console.log("Usage : node scripts/audit-report.js <dossier-de-sortie> <étiquette> --from <rapport.json>")
+  process.exit(args.includes("--help") ? 0 : 1)
+}
 
 const SEVERITIES = ["critical", "high", "moderate", "low", "info"]
 const FR = { critical: "Critique", high: "Haute", moderate: "Moyenne", low: "Faible", info: "Info" }
@@ -46,23 +45,11 @@ function readJson(file) {
   return JSON.parse(text.replace(/^﻿/, ""))
 }
 
-let raw
-if (fromFile) {
-  raw = readJson(fromFile)
-} else {
-  let out
-  try {
-    out = execSync("npm audit --json", { encoding: "utf8", maxBuffer: 50 * 1024 * 1024 })
-  } catch (e) {
-    // npm audit sort avec un code d'erreur dès qu'il trouve une faille : le JSON est quand même sur stdout
-    out = e.stdout
-  }
-  raw = JSON.parse(out)
-}
+const raw = readJson(fromFile)
 
 fs.mkdirSync(outDir, { recursive: true })
 const jsonOut = path.join(outDir, `npm-audit-${label}.json`)
-if (!fromFile || path.resolve(fromFile) !== path.resolve(jsonOut)) {
+if (path.resolve(fromFile) !== path.resolve(jsonOut)) {
   fs.writeFileSync(jsonOut, JSON.stringify(raw, null, 2) + "\n", "utf8")
 }
 
@@ -104,7 +91,7 @@ lines.push("")
 lines.push("> Fichier généré automatiquement par `scripts/audit-report.js`. Ne pas modifier à la main : relancer le script.")
 lines.push("")
 lines.push(`- Date de génération : ${date}`)
-lines.push(`- Source : ${fromFile ? "`" + fromFile.replace(/\\/g, "/") + "`" : "`npm audit --json` sur le dossier courant"}`)
+lines.push(`- Source : \`${fromFile.replace(/\\/g, "/")}\` (produit par \`npm audit --json\`)`)
 lines.push(`- Rapport complet : \`npm-audit-${label}.json\``)
 if (deps.total) lines.push(`- Dépendances analysées : ${deps.total} (production : ${deps.prod ?? "?"}, développement : ${deps.dev ?? "?"})`)
 lines.push("")
