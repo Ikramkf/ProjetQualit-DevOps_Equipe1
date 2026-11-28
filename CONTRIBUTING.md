@@ -76,7 +76,15 @@ feature/* | refactor/* | test/* | ci/* | docs/* | fix/*   ← une branche par ac
 | `chore/` | Outillage, dépendances, configuration | `chore/mise-a-jour-dependances` |
 | `feature/` | Uniquement pour de l'outillage (pas de fonctionnalité métier) | `feature/endpoint-health` |
 
-Nommez les branches en minuscules, avec des tirets, de façon explicite.
+### Nommage des branches : `type/prénom/sujet`
+
+- **type** : `chore`, `ci`, `test`, `refactor`, `fix` ou `docs`
+- **prénom** : `ikram`, `maali`, `jihen` ou `fourat`
+- **sujet** : ce que fait la branche, en 2 à 4 mots séparés par des tirets
+
+Exemples : `ci/maali/pipeline`, `test/jihen/task-service`, `chore/fourat/dockerfile`, `fix/ikram/cookie-secure`.
+
+Tout en minuscules, sans accent ni espace. Une branche par tâche, toujours créée depuis `develop`.
 
 ### Le cycle de travail
 
