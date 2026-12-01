@@ -1,0 +1,232 @@
+﻿20,3,145,3,20,"signup@15-34@src\controllers\auth.controller.ts","src\controllers\auth.controller.ts","signup","signup ( req , res , next , )",15,34
+41,4,292,3,42,"login@36-77@src\controllers\auth.controller.ts","src\controllers\auth.controller.ts","login","login ( req , res , next , )",36,77
+44,6,331,3,53,"refreshToken@79-131@src\controllers\auth.controller.ts","src\controllers\auth.controller.ts","refreshToken","refreshToken ( req , res , next )",79,131
+12,3,114,3,14,"getUserByEmail@132-145@src\controllers\auth.controller.ts","src\controllers\auth.controller.ts","getUserByEmail","getUserByEmail ( req , res , next )",132,145
+1,1,4,1,1,"(anonymous)@38-38@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",38,38
+10,4,59,1,10,"(anonymous)@42-51@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",42,51
+9,4,51,1,9,"(anonymous)@53-61@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",53,61
+1,1,24,2,1,"(anonymous)@68-68@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",68,68
+24,3,210,3,46,"getTimeline@29-74@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getTimeline","getTimeline ( req , res , next )",29,74
+1,1,4,1,1,"(anonymous)@101-101@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",101,101
+7,1,55,2,7,"(anonymous)@117-123@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",117,123
+3,3,24,1,4,"(anonymous)@159-162@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",159,162
+3,3,24,1,4,"(anonymous)@172-175@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",172,175
+3,3,24,1,4,"(anonymous)@179-182@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",179,182
+3,3,24,1,4,"(anonymous)@186-189@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",186,189
+1,1,6,1,1,"(anonymous)@208-208@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",208,208
+55,5,201,1,68,"(anonymous)@147-214@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",147,214
+76,3,340,3,155,"getOverview@75-229@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getOverview","getOverview ( req , res , next )",75,229
+4,3,45,2,4,"(anonymous)@268-271@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",268,271
+1,1,4,1,1,"(anonymous)@277-277@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",277,277
+1,1,16,1,1,"(anonymous)@278-278@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",278,278
+1,1,11,1,2,"(anonymous)@280-281@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",280,281
+1,1,6,1,1,"(anonymous)@288-288@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",288,288
+1,1,6,1,1,"(anonymous)@290-290@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",290,290
+18,1,89,1,20,"(anonymous)@275-294@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",275,294
+1,1,6,2,1,"(anonymous)@301-301@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",301,301
+58,4,324,3,88,"getProjectStats@231-318@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getProjectStats","getProjectStats ( req , res , next , )",231,318
+22,4,146,3,25,"getSprintDetails@320-344@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getSprintDetails","getSprintDetails ( req , res , next , )",320,344
+1,1,4,1,1,"(anonymous)@353-353@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","(anonymous)","(anonymous)",353,353
+15,3,120,3,17,"getSprintsStats@346-362@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getSprintsStats","getSprintsStats ( req , res , next )",346,362
+13,2,66,3,13,"getProjectsSummary@364-376@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getProjectsSummary","getProjectsSummary ( req , res , next , )",364,376
+9,2,65,3,9,"getActiveProjects@378-386@src\controllers\dashboard.controller.ts","src\controllers\dashboard.controller.ts","getActiveProjects","getActiveProjects ( req , res , next )",378,386
+32,6,173,3,33,"generateSprintReport@12-44@src\controllers\htmlReport.controller.ts","src\controllers\htmlReport.controller.ts","generateSprintReport","generateSprintReport ( req , res , next , )",12,44
+28,5,143,3,28,"generateGlobalReport@50-77@src\controllers\htmlReport.controller.ts","src\controllers\htmlReport.controller.ts","generateGlobalReport","generateGlobalReport ( req , res , next , )",50,77
+30,7,241,3,30,"scheduleMeeting@10-39@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","scheduleMeeting","scheduleMeeting ( req , res , next , )",10,39
+22,4,158,3,22,"getMeetingById@41-62@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","getMeetingById","getMeetingById ( req , res , next , )",41,62
+15,2,82,3,15,"getAllMeetings@64-78@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","getAllMeetings","getAllMeetings ( req , res , next , )",64,78
+22,4,153,3,22,"deleteMeeting@80-101@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","deleteMeeting","deleteMeeting ( req , res , next , )",80,101
+24,4,164,3,24,"updateMeetingByStudent@103-126@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","updateMeetingByStudent","updateMeetingByStudent ( req , res , next , )",103,126
+23,4,157,3,23,"validateMeetingBySupervisor@128-150@src\controllers\meeting.controller.ts","src\controllers\meeting.controller.ts","validateMeetingBySupervisor","validateMeetingBySupervisor ( req , res , next , )",128,150
+68,9,330,3,73,"createProject@18-90@src\controllers\project.controller.ts","src\controllers\project.controller.ts","createProject","createProject ( req , res , next , )",18,90
+31,6,217,3,31,"getAllProjects@96-126@src\controllers\project.controller.ts","src\controllers\project.controller.ts","getAllProjects","getAllProjects ( req , res , next , )",96,126
+27,7,210,3,32,"getMyProject@128-159@src\controllers\project.controller.ts","src\controllers\project.controller.ts","getMyProject","getMyProject ( req , res , next )",128,159
+43,13,276,3,44,"getProjectById@165-208@src\controllers\project.controller.ts","src\controllers\project.controller.ts","getProjectById","getProjectById ( req , res , next , )",165,208
+64,16,416,3,71,"updateProject@213-283@src\controllers\project.controller.ts","src\controllers\project.controller.ts","updateProject","updateProject ( req , res , next , )",213,283
+25,6,154,3,25,"deleteProject@289-313@src\controllers\project.controller.ts","src\controllers\project.controller.ts","deleteProject","deleteProject ( req , res , next , )",289,313
+33,6,195,3,33,"archiveProject@319-351@src\controllers\project.controller.ts","src\controllers\project.controller.ts","archiveProject","archiveProject ( req , res , next , )",319,351
+15,3,115,3,16,"UploadReport@10-25@src\controllers\report.controller.ts","src\controllers\report.controller.ts","UploadReport","UploadReport ( req , res , next )",10,25
+9,2,67,3,9,"getAllReports@27-35@src\controllers\report.controller.ts","src\controllers\report.controller.ts","getAllReports","getAllReports ( req , res , next )",27,35
+15,2,84,3,15,"updateReport@36-50@src\controllers\report.controller.ts","src\controllers\report.controller.ts","updateReport","updateReport ( req , res , next )",36,50
+10,2,73,3,10,"getReportsById@52-61@src\controllers\report.controller.ts","src\controllers\report.controller.ts","getReportsById","getReportsById ( req , res , next )",52,61
+10,2,59,3,11,"deleteReport@63-73@src\controllers\report.controller.ts","src\controllers\report.controller.ts","deleteReport","deleteReport ( req , res , next )",63,73
+1,1,6,1,1,"(anonymous)@56-56@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",56,56
+1,1,8,2,1,"(anonymous)@57-57@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",57,57
+1,1,6,1,1,"(anonymous)@59-59@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",59,59
+1,1,8,2,1,"(anonymous)@60-60@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",60,60
+66,13,452,3,73,"createSprint@19-91@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","createSprint","createSprint ( req , res , next , )",19,91
+34,10,220,3,35,"getSprintsByProject@97-131@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","getSprintsByProject","getSprintsByProject ( req , res , next , )",97,131
+30,5,159,3,31,"getSprintById@137-167@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","getSprintById","getSprintById ( req , res , next , )",137,167
+1,1,6,1,1,"(anonymous)@235-235@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",235,235
+1,1,8,2,1,"(anonymous)@236-236@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",236,236
+1,1,6,1,1,"(anonymous)@238-238@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",238,238
+1,1,8,2,1,"(anonymous)@239-239@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","(anonymous)","(anonymous)",239,239
+82,26,599,3,91,"updateSprint@173-263@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","updateSprint","updateSprint ( req , res , next , )",173,263
+26,6,171,3,26,"deleteSprint@269-294@src\controllers\sprint.controller.ts","src\controllers\sprint.controller.ts","deleteSprint","deleteSprint ( req , res , next , )",269,294
+15,3,89,3,13,"getHistoryById@12-24@src\controllers\TaskHistory.controller.ts","src\controllers\TaskHistory.controller.ts","getHistoryById","getHistoryById ( req , res , next , )",12,24
+16,3,95,3,14,"getHistoryByTask@30-43@src\controllers\TaskHistory.controller.ts","src\controllers\TaskHistory.controller.ts","getHistoryByTask","getHistoryByTask ( req , res , next , )",30,43
+13,3,92,3,10,"createTask@17-26@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","createTask","createTask ( req , res , next , )",17,26
+13,3,89,3,10,"getTaskById@32-41@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","getTaskById","getTaskById ( req , res , next , )",32,41
+16,3,90,3,13,"getTasksByUserStory@47-59@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","getTasksByUserStory","getTasksByUserStory ( req , res , next , )",47,59
+17,3,98,3,14,"updateTask@65-78@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","updateTask","updateTask ( req , res , next , )",65,78
+19,3,107,3,19,"updateTaskStatus@84-102@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","updateTaskStatus","updateTaskStatus ( req , res , next , )",84,102
+13,3,90,3,11,"deleteTask@108-118@src\controllers\tasks.controller.ts","src\controllers\tasks.controller.ts","deleteTask","deleteTask ( req , res , next , )",108,118
+16,3,93,3,14,"createUserStory@16-29@src\controllers\userStory.controller.ts","src\controllers\userStory.controller.ts","createUserStory","createUserStory ( req , res , next , )",16,29
+18,4,115,3,16,"getUserStoriesBySprint@35-50@src\controllers\userStory.controller.ts","src\controllers\userStory.controller.ts","getUserStoriesBySprint","getUserStoriesBySprint ( req , res , next , )",35,50
+16,3,99,3,14,"getUserStoryById@56-69@src\controllers\userStory.controller.ts","src\controllers\userStory.controller.ts","getUserStoryById","getUserStoryById ( req , res , next , )",56,69
+17,3,103,3,15,"updateUserStory@75-89@src\controllers\userStory.controller.ts","src\controllers\userStory.controller.ts","updateUserStory","updateUserStory ( req , res , next , )",75,89
+16,3,100,3,14,"deleteUserStory@95-108@src\controllers\userStory.controller.ts","src\controllers\userStory.controller.ts","deleteUserStory","deleteUserStory ( req , res , next , )",95,108
+37,5,183,3,38,"createValidation@13-50@src\controllers\validation.controller.ts","src\controllers\validation.controller.ts","createValidation","createValidation ( req , res , next , )",13,50
+18,3,120,3,18,"getValidationsByTaskId@52-69@src\controllers\validation.controller.ts","src\controllers\validation.controller.ts","getValidationsByTaskId","getValidationsByTaskId ( req , res , next , )",52,69
+25,3,122,3,25,"getValidationsByUserStoryId@71-95@src\controllers\validation.controller.ts","src\controllers\validation.controller.ts","getValidationsByUserStoryId","getValidationsByUserStoryId ( req , res , next , )",71,95
+22,3,122,3,18,"getValidationsBySprintId@101-118@src\controllers\validation.controller.ts","src\controllers\validation.controller.ts","getValidationsBySprintId","getValidationsBySprintId ( req , res , next , )",101,118
+15,2,83,3,15,"getValidationById@120-134@src\controllers\validation.controller.ts","src\controllers\validation.controller.ts","getValidationById","getValidationById ( req , res , next , )",120,134
+22,4,121,3,21,"authMiddleware@25-45@src\middlewares\auth.middleware.ts","src\middlewares\auth.middleware.ts","authMiddleware","authMiddleware ( req , res , next , )",25,45
+3,1,15,3,3,"destination@13-15@src\middlewares\multer.middleware.ts","src\middlewares\multer.middleware.ts","destination","destination ( req , file , cb )",13,15
+7,1,54,3,7,"filename@16-22@src\middlewares\multer.middleware.ts","src\middlewares\multer.middleware.ts","filename","filename ( req , file , cb )",16,22
+11,2,56,3,7,"fileFilter@29-35@src\middlewares\multer.middleware.ts","src\middlewares\multer.middleware.ts","fileFilter","fileFilter ( req , file , cb , )",29,35
+9,3,60,3,11,"(anonymous)@7-17@src\middlewares\roleGuard.middleware.ts","src\middlewares\roleGuard.middleware.ts","(anonymous)","(anonymous)",7,17
+3,1,27,1,13,"roleGuard@6-18@src\middlewares\roleGuard.middleware.ts","src\middlewares\roleGuard.middleware.ts","roleGuard","roleGuard ( allowedRoles )",6,18
+8,2,42,3,8,"(anonymous)@10-17@src\middlewares\validation.middleware.ts","src\middlewares\validation.middleware.ts","(anonymous)","(anonymous)",10,17
+6,1,35,2,13,"validateRequest@6-18@src\middlewares\validation.middleware.ts","src\middlewares\validation.middleware.ts","validateRequest","validateRequest ( schema , fieldName , )",6,18
+1,1,6,1,1,"(anonymous)@14-14@src\schemas\meeting.schema.ts","src\schemas\meeting.schema.ts","(anonymous)","(anonymous)",14,14
+1,3,17,1,1,"(anonymous)@21-21@src\schemas\tasks.schema.ts","src\schemas\tasks.schema.ts","(anonymous)","(anonymous)",21,21
+1,3,17,1,1,"(anonymous)@51-51@src\schemas\tasks.schema.ts","src\schemas\tasks.schema.ts","(anonymous)","(anonymous)",51,51
+14,1,68,1,15,"getUserProjects@12-26@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getUserProjects","getUserProjects ( userId )",12,26
+10,1,48,1,11,"getProjectBasicInfo@28-38@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getProjectBasicInfo","getProjectBasicInfo ( userId )",28,38
+138,1,530,1,142,"getTimelineData@40-181@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getTimelineData","getTimelineData ( projectIds )",40,181
+50,1,238,1,51,"getTasksStatistics@183-233@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getTasksStatistics","getTasksStatistics ( projectIds )",183,233
+8,1,45,1,9,"getSprintsByProjectIds@235-243@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getSprintsByProjectIds","getSprintsByProjectIds ( projectIds )",235,243
+12,1,74,1,13,"getUpcomingMeetings@245-257@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getUpcomingMeetings","getUpcomingMeetings ( projectIds )",245,257
+39,2,147,1,40,"getPendingValidationsCount@259-298@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getPendingValidationsCount","getPendingValidationsCount ( projectIds )",259,298
+11,1,65,1,12,"getRecentReportVersions@300-311@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getRecentReportVersions","getRecentReportVersions ( projectIds )",300,311
+168,1,711,1,174,"getProjectDetails@313-486@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getProjectDetails","getProjectDetails ( projectId )",313,486
+11,1,53,2,12,"isUserAuthorizedForProject@488-499@src\services\dashboard.service.ts","src\services\dashboard.service.ts","isUserAuthorizedForProject","isUserAuthorizedForProject ( userId , projectId )",488,499
+8,1,44,1,8,"getProjectById@501-508@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getProjectById","getProjectById ( projectId )",501,508
+67,1,245,1,68,"getSprintsStatistics@509-576@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getSprintsStatistics","getSprintsStatistics ( projectIds )",509,576
+4,1,17,1,4,"(anonymous)@641-644@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",641,644
+65,1,311,1,69,"getSprintDetails@578-646@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getSprintDetails","getSprintDetails ( sprintId )",578,646
+1,1,4,1,1,"(anonymous)@650-650@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",650,650
+1,1,6,2,1,"(anonymous)@666-666@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",666,666
+1,1,6,2,1,"(anonymous)@667-667@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",667,667
+1,1,8,1,1,"(anonymous)@668-668@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",668,668
+29,2,173,1,32,"getProjectsSummary@648-679@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getProjectsSummary","getProjectsSummary ( userId )",648,679
+1,1,4,1,1,"(anonymous)@683-683@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",683,683
+1,1,15,1,1,"(anonymous)@692-692@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",692,692
+1,1,8,1,1,"(anonymous)@694-694@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",694,694
+6,1,21,1,6,"(anonymous)@690-695@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",690,695
+1,1,15,1,1,"(anonymous)@697-697@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",697,697
+1,1,15,1,1,"(anonymous)@700-700@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",700,700
+1,1,8,1,1,"(anonymous)@705-705@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",705,705
+16,3,85,1,17,"(anonymous)@695-711@src\services\dashboard.service.ts","src\services\dashboard.service.ts","(anonymous)","(anonymous)",695,711
+13,1,85,1,37,"getActiveProjects@681-717@src\services\dashboard.service.ts","src\services\dashboard.service.ts","getActiveProjects","getActiveProjects ( userId )",681,717
+17,3,127,2,20,"isAuthorizedForProject@40-59@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","isAuthorizedForProject","isAuthorizedForProject ( userId , projectId )",40,59
+1,1,4,1,1,"(anonymous)@135-135@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",135,135
+1,1,13,1,2,"(anonymous)@134-135@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",134,135
+65,10,466,3,87,"generateSprintReport@61-147@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","generateSprintReport","generateSprintReport ( userId , projectId , sprintId , )",61,147
+1,1,4,1,1,"(anonymous)@188-188@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",188,188
+1,1,4,1,1,"(anonymous)@233-233@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",233,233
+79,8,565,2,108,"generateGlobalReport@149-256@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","generateGlobalReport","generateGlobalReport ( userId , projectId )",149,256
+13,2,57,1,13,"(anonymous)@262-274@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",262,274
+14,1,63,1,14,"(anonymous)@277-290@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",277,290
+13,1,61,1,13,"(anonymous)@293-305@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",293,305
+13,2,59,1,13,"(anonymous)@308-320@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",308,320
+1,1,24,2,1,"(anonymous)@323-323@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",323,323
+8,1,80,4,67,"buildTimeline@258-324@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","buildTimeline","buildTimeline ( meetings , validations , taskHistory , reportVersions )",258,324
+13,4,65,1,14,"(anonymous)@332-345@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",332,345
+8,1,40,1,23,"getPendingValidations@326-348@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","getPendingValidations","getPendingValidations ( tasks )",326,348
+22,7,67,1,23,"(anonymous)@362-384@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",362,384
+14,3,82,1,14,"(anonymous)@402-415@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",402,415
+13,6,99,1,26,"(anonymous)@391-416@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",391,416
+11,4,67,1,60,"(anonymous)@359-418@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",359,418
+11,2,60,1,11,"(anonymous)@450-460@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",450,460
+42,6,238,4,114,"buildSprintReportData@350-463@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","buildSprintReportData","buildSprintReportData ( project , sprint , userStories [ ] , taskHistory [ ] )",350,463
+1,1,8,1,1,"(anonymous)@477-477@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",477,477
+1,1,8,1,1,"(anonymous)@480-480@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",480,480
+1,1,8,1,1,"(anonymous)@483-483@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",483,483
+1,1,8,1,1,"(anonymous)@486-486@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",486,486
+1,2,11,1,1,"(anonymous)@491-491@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",491,491
+1,2,10,2,1,"(anonymous)@498-498@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",498,498
+1,1,8,1,1,"(anonymous)@502-502@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",502,502
+1,2,10,2,1,"(anonymous)@503-503@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",503,503
+1,1,16,1,1,"(anonymous)@507-507@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",507,507
+1,1,16,1,1,"(anonymous)@511-511@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",511,511
+3,1,11,1,4,"(anonymous)@509-512@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",509,512
+1,1,8,1,1,"(anonymous)@515-515@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",515,515
+1,2,11,1,1,"(anonymous)@518-518@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",518,518
+34,3,169,1,37,"(anonymous)@505-541@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",505,541
+1,1,16,1,1,"(anonymous)@545-545@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",545,545
+1,1,8,1,1,"(anonymous)@548-548@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",548,548
+1,2,11,1,1,"(anonymous)@551-551@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",551,551
+1,1,16,1,1,"(anonymous)@554-554@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",554,554
+6,2,47,1,6,"(anonymous)@582-587@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",582,587
+9,6,79,1,14,"(anonymous)@575-588@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",575,588
+34,6,183,1,48,"(anonymous)@543-590@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",543,590
+4,1,16,1,4,"(anonymous)@603-606@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",603,606
+14,3,97,1,17,"(anonymous)@592-608@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",592,608
+10,2,54,1,10,"(anonymous)@610-619@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","(anonymous)","(anonymous)",610,619
+112,14,634,8,233,"buildGlobalReportData@465-697@src\services\htmlReport.service.ts","src\services\htmlReport.service.ts","buildGlobalReportData","buildGlobalReportData ( project , sprints [ ] , userStories [ ] , meetings [ ] , allTasks [ ] , reportVersions [ ] , timeline [ ] , pendingValidations { total : 0 , byTask : [ ] } )",465,697
+29,11,212,2,32,"scheduleMeeting@15-46@src\services\meeting.service.ts","src\services\meeting.service.ts","scheduleMeeting","scheduleMeeting ( data , plannedBy )",15,46
+10,3,72,2,10,"getMeetingById@48-57@src\services\meeting.service.ts","src\services\meeting.service.ts","getMeetingById","getMeetingById ( id , userId )",48,57
+1,1,8,1,1,"(anonymous)@77-77@src\services\meeting.service.ts","src\services\meeting.service.ts","(anonymous)","(anonymous)",77,77
+1,1,8,1,1,"(anonymous)@85-85@src\services\meeting.service.ts","src\services\meeting.service.ts","(anonymous)","(anonymous)",85,85
+1,1,6,1,1,"(anonymous)@97-97@src\services\meeting.service.ts","src\services\meeting.service.ts","(anonymous)","(anonymous)",97,97
+33,6,228,1,40,"getAllMeetings@59-98@src\services\meeting.service.ts","src\services\meeting.service.ts","getAllMeetings","getAllMeetings ( userId )",59,98
+10,3,72,2,10,"deleteMeeting@100-109@src\services\meeting.service.ts","src\services\meeting.service.ts","deleteMeeting","deleteMeeting ( id , userId )",100,109
+5,2,24,1,5,"(anonymous)@130-134@src\services\meeting.service.ts","src\services\meeting.service.ts","(anonymous)","(anonymous)",130,134
+22,3,104,3,28,"updateMeetingByStudent@111-138@src\services\meeting.service.ts","src\services\meeting.service.ts","updateMeetingByStudent","updateMeetingByStudent ( id , userId , data , )",111,138
+18,4,119,2,18,"validateMeetingBySupervisor@140-157@src\services\meeting.service.ts","src\services\meeting.service.ts","validateMeetingBySupervisor","validateMeetingBySupervisor ( id , supervisorId )",140,157
+12,4,68,2,14,"isAuthorizedForProject@9-22@src\services\report.service.ts","src\services\report.service.ts","isAuthorizedForProject","isAuthorizedForProject ( userId , projectId , )",9,22
+24,4,162,4,28,"uploadReport@24-51@src\services\report.service.ts","src\services\report.service.ts","uploadReport","uploadReport ( userId , fileUrl , notes , originalFileName , )",24,51
+14,4,106,2,15,"getReportById@54-68@src\services\report.service.ts","src\services\report.service.ts","getReportById","getReportById ( userId , reportId )",54,68
+1,1,4,1,1,"(anonymous)@79-79@src\services\report.service.ts","src\services\report.service.ts","(anonymous)","(anonymous)",79,79
+16,1,94,1,19,"getAllReports@70-88@src\services\report.service.ts","src\services\report.service.ts","getAllReports","getAllReports ( userId )",70,88
+17,3,94,3,19,"updateReport@90-108@src\services\report.service.ts","src\services\report.service.ts","updateReport","updateReport ( userId , reportId , updatedData , )",90,108
+9,3,73,2,11,"deleteReport@111-121@src\services\report.service.ts","src\services\report.service.ts","deleteReport","deleteReport ( userId , reportId )",111,121
+33,1,137,2,34,"isAuthorizedForSprint@5-38@src\services\sprint.service.ts","src\services\sprint.service.ts","isAuthorizedForSprint","isAuthorizedForSprint ( userId , sprintId )",5,38
+5,1,33,1,5,"getSprintsByProject@40-44@src\services\sprint.service.ts","src\services\sprint.service.ts","getSprintsByProject","getSprintsByProject ( projectId )",40,44
+43,1,193,2,49,"isAuthorizedForTask@13-61@src\services\task.service.ts","src\services\task.service.ts","isAuthorizedForTask","isAuthorizedForTask ( userId , taskId )",13,61
+34,1,163,2,39,"isAuthorizedForTaskCreation@63-101@src\services\task.service.ts","src\services\task.service.ts","isAuthorizedForTaskCreation","isAuthorizedForTaskCreation ( userId , userStoryId )",63,101
+3,1,19,1,3,"userStoryExists@103-105@src\services\task.service.ts","src\services\task.service.ts","userStoryExists","userStoryExists ( userStoryId )",103,105
+3,1,19,1,3,"userExists@107-109@src\services\task.service.ts","src\services\task.service.ts","userExists","userExists ( userId )",107,109
+26,4,137,2,30,"createTask@111-140@src\services\task.service.ts","src\services\task.service.ts","createTask","createTask ( userId , data )",111,140
+9,3,83,2,12,"getTaskById@142-153@src\services\task.service.ts","src\services\task.service.ts","getTaskById","getTaskById ( userId , taskId )",142,153
+13,3,80,2,17,"getTasksByUserStory@155-171@src\services\task.service.ts","src\services\task.service.ts","getTasksByUserStory","getTasksByUserStory ( userId , userStoryId )",155,171
+19,6,167,3,23,"updateTask@173-195@src\services\task.service.ts","src\services\task.service.ts","updateTask","updateTask ( userId , taskId , body )",173,195
+22,5,175,4,31,"updateStatus@199-229@src\services\task.service.ts","src\services\task.service.ts","updateStatus","updateStatus ( userId , taskId , newStatus , reason )",199,229
+9,4,96,2,12,"deleteTask@231-242@src\services\task.service.ts","src\services\task.service.ts","deleteTask","deleteTask ( userId , taskId )",231,242
+27,5,146,5,31,"createHistory@10-40@src\services\taskHistory.service.ts","src\services\taskHistory.service.ts","createHistory","createHistory ( taskId , fromStatus , toStatus , changedBy , reason , )",10,40
+9,2,52,1,11,"getHistoryById@42-52@src\services\taskHistory.service.ts","src\services\taskHistory.service.ts","getHistoryById","getHistoryById ( historyId )",42,52
+11,2,80,2,14,"getHistoryByTask@54-67@src\services\taskHistory.service.ts","src\services\taskHistory.service.ts","getHistoryByTask","getHistoryByTask ( userId , taskId )",54,67
+26,1,124,2,27,"isAuthorizedForSprint@8-34@src\services\userStory.service.ts","src\services\userStory.service.ts","isAuthorizedForSprint","isAuthorizedForSprint ( userId , sprintId )",8,34
+36,1,164,2,37,"isAuthorizedForUserStory@36-72@src\services\userStory.service.ts","src\services\userStory.service.ts","isAuthorizedForUserStory","isAuthorizedForUserStory ( userId , userStoryId )",36,72
+6,2,54,2,7,"createUserStory@74-80@src\services\userStory.service.ts","src\services\userStory.service.ts","createUserStory","createUserStory ( userId , data )",74,80
+5,2,54,2,6,"getUserStoriesBySprint@82-87@src\services\userStory.service.ts","src\services\userStory.service.ts","getUserStoriesBySprint","getUserStoriesBySprint ( userId , sprintId )",82,87
+7,3,74,2,9,"getUserStoryById@89-97@src\services\userStory.service.ts","src\services\userStory.service.ts","getUserStoryById","getUserStoryById ( userId , storyId )",89,97
+10,3,91,3,13,"updateUserStory@99-111@src\services\userStory.service.ts","src\services\userStory.service.ts","updateUserStory","updateUserStory ( userId , storyId , update )",99,111
+6,2,49,2,7,"deleteUserStory@113-119@src\services\userStory.service.ts","src\services\userStory.service.ts","deleteUserStory","deleteUserStory ( userId , storyId )",113,119
+42,1,187,2,47,"isAuthorizedForTaskValidation@8-54@src\services\validation.service.ts","src\services\validation.service.ts","isAuthorizedForTaskValidation","isAuthorizedForTaskValidation ( userId , taskId )",8,54
+19,1,68,1,19,"getValidationsByUserStoryId@56-74@src\services\validation.service.ts","src\services\validation.service.ts","getValidationsByUserStoryId","getValidationsByUserStoryId ( userStoryId )",56,74
+30,1,99,1,30,"getValidationsBySprintId@76-105@src\services\validation.service.ts","src\services\validation.service.ts","getValidationsBySprintId","getValidationsBySprintId ( sprintId )",76,105
+4,1,21,1,4,"getValidationsByTaskId@107-110@src\services\validation.service.ts","src\services\validation.service.ts","getValidationsByTaskId","getValidationsByTaskId ( taskId )",107,110
+6,1,25,2,6,"createValidation@112-117@src\services\validation.service.ts","src\services\validation.service.ts","createValidation","createValidation ( validation , validatorId , )",112,117
+4,1,19,1,4,"getValidationById@119-122@src\services\validation.service.ts","src\services\validation.service.ts","getValidationById","getValidationById ( validationId )",119,122
+3,1,23,2,3,"registerModule@6-8@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","registerModule","registerModule ( moduleName , module )",6,8
+1,1,8,1,1,"(anonymous)@58-58@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","(anonymous)","(anonymous)",58,58
+7,2,27,1,7,"(anonymous)@56-62@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","(anonymous)","(anonymous)",56,62
+1,1,6,1,1,"(anonymous)@70-70@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","(anonymous)","(anonymous)",70,70
+18,4,113,2,31,"(anonymous)@44-74@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","(anonymous)","(anonymous)",44,74
+35,1,134,0,68,"getMergedSpec@10-77@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","getMergedSpec","getMergedSpec ( )",10,77
+3,1,21,0,3,"listModules@79-81@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","listModules","listModules ( )",79,81
+3,1,20,1,3,"getModule@83-85@src\swagger\swagger.manager.ts","src\swagger\swagger.manager.ts","getModule","getModule ( moduleName )",83,85
+7,1,22,0,8,"getFullSwaggerSpec@29-36@src\swagger\swagger.ts","src\swagger\swagger.ts","getFullSwaggerSpec","getFullSwaggerSpec ( )",29,36
+6,2,34,2,3,"calculatePercentage@6-8@src\util\helpers\dashboard.helper.ts","src\util\helpers\dashboard.helper.ts","calculatePercentage","calculatePercentage ( completed , total , )",6,8
+5,2,38,1,5,"normalizeMember@10-14@src\util\helpers\dashboard.helper.ts","src\util\helpers\dashboard.helper.ts","normalizeMember","normalizeMember ( member )",10,14
+6,1,38,3,6,"constructor@10-15@src\util\httpError.ts","src\util\httpError.ts","constructor","constructor ( statusCode , error , stack )",10,15
+99,2,541,0,112,"seedDatabase@23-134@src\util\seed.ts","src\util\seed.ts","seedDatabase","seedDatabase ( )",23,134
+3,1,8,2,3,"(anonymous)@54-56@src\app.ts","src\app.ts","(anonymous)","(anonymous)",54,56
+11,1,45,2,11,"(anonymous)@58-68@src\app.ts","src\app.ts","(anonymous)","(anonymous)",58,68
+23,4,115,4,23,"(anonymous)@95-117@src\app.ts","src\app.ts","(anonymous)","(anonymous)",95,117
+1,1,7,0,1,"(anonymous)@12-12@src\server.ts","src\server.ts","(anonymous)","(anonymous)",12,12
+3,1,8,1,3,"(anonymous)@13-15@src\server.ts","src\server.ts","(anonymous)","(anonymous)",13,15
+6,1,49,0,6,"(anonymous)@17-22@src\server.ts","src\server.ts","(anonymous)","(anonymous)",17,22

@@ -1,0 +1,6 @@
+﻿src\controllers\project.controller.ts:165: warning: getProjectById has 43 NLOC, 13 CCN, 276 token, 3 PARAM, 44 length, 0 ND
+src\controllers\project.controller.ts:213: warning: updateProject has 64 NLOC, 16 CCN, 416 token, 3 PARAM, 71 length, 0 ND
+src\controllers\sprint.controller.ts:19: warning: createSprint has 66 NLOC, 13 CCN, 452 token, 3 PARAM, 73 length, 0 ND
+src\controllers\sprint.controller.ts:173: warning: updateSprint has 82 NLOC, 26 CCN, 599 token, 3 PARAM, 91 length, 0 ND
+src\services\htmlReport.service.ts:465: warning: buildGlobalReportData has 112 NLOC, 14 CCN, 634 token, 8 PARAM, 233 length, 0 ND
+src\services\meeting.service.ts:15: warning: scheduleMeeting has 29 NLOC, 11 CCN, 212 token, 2 PARAM, 32 length, 0 ND
